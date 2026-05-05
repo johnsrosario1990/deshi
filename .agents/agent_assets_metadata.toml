@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "AZgRsdk6R0yjcGUF4vAJE"
+uri = "file://VERCEL_DEPLOY.md"
+type = "text"
+title = "Vercel Deployment Guide (বাংলা)"

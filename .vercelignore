@@ -1,0 +1,14 @@
+node_modules
+**/node_modules
+**/dist
+.git
+.replit
+replit.nix
+.local
+.cache
+attached_assets
+artifacts/mockup-sandbox
+artifacts/api-server/dist
+*.log
+.env 
+.env.local
